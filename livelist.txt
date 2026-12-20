@@ -1,10 +1,10 @@
-Guovin.m3u|20261220|387.1K|https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u|X4更新专用接口|null|
-综合直播.php|20261220|41.9K|http://193.123.86.190:14888/TV/iptv.php|嗷呜|bingcha/1.1 (mianfeifenxiang)|
-虎牙一起看.m3u|20261220|188.5K|https://sub.ottiptv.cc/huyayqk.m3u|嗷呜|okHttp/Mod-1.5.0.0|
-斗鱼一起看.m3u|20261220|169.0K|https://sub.ottiptv.cc/douyuyqk.m3u|嗷呜|okHttp/Mod-1.5.0.0|
-B站直播.m3u|20261220|40.8K|https://sub.ottiptv.cc/bililive.m3u|嗷呜|okHttp/Mod-1.5.0.0|
-YY轮播.m3u|20261220|108.1K|https://sub.ottiptv.cc/yylunbo.m3u|嗷呜|okHttp/Mod-1.5.0.0|
-Supprise.txt|20261220|133.3K|http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt|饭太硬|null|
-Kimentanm1线.m3u|20261220|21.8K|https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u|饭太硬|null|
+Guovin.m3u|20261221|387.1K|https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u|X4更新专用接口|null|
+综合直播.php|20261221|41.9K|http://193.123.86.190:14888/TV/iptv.php|嗷呜|bingcha/1.1 (mianfeifenxiang)|
+虎牙一起看.m3u|20261221|188.1K|https://sub.ottiptv.cc/huyayqk.m3u|嗷呜|okHttp/Mod-1.5.0.0|
+斗鱼一起看.m3u|20261221|169.3K|https://sub.ottiptv.cc/douyuyqk.m3u|嗷呜|okHttp/Mod-1.5.0.0|
+B站直播.m3u|20261221|91.7K|https://sub.ottiptv.cc/bililive.m3u|嗷呜|okHttp/Mod-1.5.0.0|
+YY轮播.m3u|20261221|109.8K|https://sub.ottiptv.cc/yylunbo.m3u|嗷呜|okHttp/Mod-1.5.0.0|
+Supprise.txt|20261221|122.0K|http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt|饭太硬|null|
+Kimentanm1线.m3u|20261221|21.8K|https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u|饭太硬|null|
 Kimentanm.m3u|20261101|21.4K|https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u|饭太硬|null|
 范明明需开启V6网络.m3u|20260930|12.5K|https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u|饭太硬|null|
