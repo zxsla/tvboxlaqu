@@ -49,13 +49,19 @@
       "source": "摸鱼"
     },
     {
+      "name": "Kimentanm1线",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "",
+      "source": "潇洒"
+    },
+    {
       "name": "Supprise",
       "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ua": "",
       "source": "饭太硬"
     },
     {
-      "name": "Kimentanm1线",
+      "name": "Kimentanm2线",
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
       "source": "饭太硬"
