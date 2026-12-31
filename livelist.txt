@@ -1,11 +1,11 @@
-Guovin.m3u|20261230|387.1K|https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u|X4更新专用接口|null|
-综合直播.php|20261230|41.9K|http://193.123.86.190:14888/TV/iptv.php|嗷呜|bingcha/1.1 (mianfeifenxiang)|
-虎牙一起看.m3u|20261230|183.2K|https://sub.ottiptv.cc/huyayqk.m3u|嗷呜|okHttp/Mod-1.5.0.0|
-斗鱼一起看.m3u|20261230|169.1K|https://sub.ottiptv.cc/douyuyqk.m3u|嗷呜|okHttp/Mod-1.5.0.0|
-B站直播.m3u|20261230|36.9K|https://sub.ottiptv.cc/bililive.m3u|嗷呜|okHttp/Mod-1.5.0.0|
-YY轮播.m3u|20261230|110.9K|https://sub.ottiptv.cc/yylunbo.m3u|嗷呜|okHttp/Mod-1.5.0.0|
-Kimentanm1线.m3u|20261230|21.8K|https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u|潇洒|null|
-Supprise.txt|20261230|117.2K|http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt|饭太硬|null|
-Kimentanm2线.m3u|20261230|21.8K|https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u|饭太硬|null|
+Guovin.m3u|20261231|387.1K|https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u|X4更新专用接口|null|
+综合直播.php|20261231|41.9K|http://193.123.86.190:14888/TV/iptv.php|嗷呜|bingcha/1.1 (mianfeifenxiang)|
+虎牙一起看.m3u|20261231|184.8K|https://sub.ottiptv.cc/huyayqk.m3u|嗷呜|okHttp/Mod-1.5.0.0|
+斗鱼一起看.m3u|20261231|169.9K|https://sub.ottiptv.cc/douyuyqk.m3u|嗷呜|okHttp/Mod-1.5.0.0|
+B站直播.m3u|20261231|63.1K|https://sub.ottiptv.cc/bililive.m3u|嗷呜|okHttp/Mod-1.5.0.0|
+YY轮播.m3u|20261231|112.5K|https://sub.ottiptv.cc/yylunbo.m3u|嗷呜|okHttp/Mod-1.5.0.0|
+Kimentanm1线.m3u|20261231|21.8K|https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u|潇洒|null|
+Supprise.txt|20261231|117.5K|http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt|饭太硬|null|
+Kimentanm2线.m3u|20261231|21.8K|https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u|饭太硬|null|
 Kimentanm.m3u|20261101|21.4K|https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u|饭太硬|null|
 范明明需开启V6网络.m3u|20260930|12.5K|https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u|饭太硬|null|
